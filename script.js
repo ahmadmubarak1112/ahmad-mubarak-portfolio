@@ -70,8 +70,8 @@ downloadCv.addEventListener("click", function() {
 
     const downloadLink = document.createElement("a");
 
-    downloadLink.href = "assets/cv/Ahmad Mubarak CV.pdf";
-    downloadLink.download = "Ahmad Mubarak CV.pdf";
+    downloadLink.href = "assets/cv/Resume_Ahmad_Mubarak.pdf";
+    downloadLink.download = "Resume_Ahmad_Mubarak.pdf";
 
     downloadLink.click();
 
